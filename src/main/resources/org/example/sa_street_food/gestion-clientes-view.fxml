@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15.0" prefWidth="800.0" prefHeight="600.0" stylesheets="@styles.css"
+      style="-fx-background-color: #F5F6FA;" xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.sa_street_food.controller.GestionClientesController">
+
+    <padding>
+        <Insets top="20.0" bottom="20.0" left="20.0" right="20.0"/>
+    </padding>
+
+    <children>
+
+        <HBox spacing="10.0" alignment="CENTER_LEFT">
+
+            <children>
+
+                <VBox spacing="4.0">
+
+                    <children>
+
+                        <Label text="Gestión de clientes"
+                               style="-fx-font-size: 24px;-fx-font-weight: bold; -fx-text-fill: #20252D;"/>
+
+                        <Label text="Administra los clientes de tu local"
+                               style="-fx-font-size: 13px; -fx-text-fill: #6B7280;"/>
+
+                    </children>
+
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button fx:id="btnNuevoCliente" text="+ Nuevo cliente" prefHeight="38.0"
+                        style="-fx-background-color: #F59E0B; -fx-background-radius: 5;-fx-text-fill: #20252D;-fx-font-weight: bold;-fx-cursor: hand;"/>
+
+            </children>
+
+        </HBox>
+
+        <VBox spacing="8.0" prefHeight="90.0"
+              style="-fx-background-color: white; -fx-background-radius: 8;-fx-border-color: #E5E7EB; -fx-border-radius: 8;">
+
+            <padding>
+                <Insets top="12.0" bottom="12.0" left="15.0" right="15.0"/>
+            </padding>
+
+            <children>
+
+                <Label text="Total de clientes" style="-fx-font-size: 13px;-fx-text-fill: #6B7280;"/>
+
+                <Label fx:id="lblTotalClientes" text="0"
+                       style="-fx-font-size: 28px;-fx-font-weight: bold;-fx-text-fill: #20252D;"/>
+
+            </children>
+
+        </VBox>
+
+
+        <TextField fx:id="txtBuscarCliente" promptText="Buscar por nombre o RUT..." prefHeight="38.0"
+                   maxWidth="1.7976931348623157E308"
+                   style="-fx-background-color: white; -fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;-fx-font-size: 13px;"/>
+
+        <TableView fx:id="tblClientes" editable="false" VBox.vgrow="ALWAYS">
+
+            <columns>
+
+                <TableColumn fx:id="colRut" text="RUT" prefWidth="160.0"/>
+
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="320.0"/>
+
+                <TableColumn fx:id="colTelefono" text="Teléfono" prefWidth="180.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <HBox spacing="10.0" alignment="CENTER_LEFT">
+
+            <children>
+
+                <Button fx:id="btnModificarCliente" text="Modificar" prefHeight="36.0" prefWidth="110.0"
+                        style="-fx-background-color: #374151;-fx-background-radius: 5;-fx-text-fill: white;-fx-font-weight: bold; -fx-cursor: hand;"/>
+
+                <Button fx:id="btnEliminarCliente" text="Eliminar" prefHeight="36.0" prefWidth="110.0"
+                        style="-fx-background-color: #B91C1C;-fx-background-radius: 5;-fx-text-fill: white;-fx-font-weight: bold;-fx-cursor: hand;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="btnActualizarClientes" text="Actualizar" prefHeight="36.0" prefWidth="110.0"
+                        style="-fx-background-color: #6B7280;  -fx-background-radius: 5; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+            </children>
+
+        </HBox>
+
+    </children>
+
+</VBox>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefWidth="500.0" prefHeight="500.0" stylesheets="@styles.css" style="-fx-background-color: #F5F6FA;"
+            xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.sa_street_food.controller.FormularioClienteController">
+
+
+    <top>
+        <VBox spacing="6.0"
+              style="-fx-background-color: #20252D;">
+            <padding>
+                <Insets top="20.0" bottom="20.0" left="25.0" right="25.0"/>
+            </padding>
+            <children>
+                <Label text="S&amp;A Street Food"
+                       style="-fx-font-size: 14px;-fx-font-weight: bold;-fx-text-fill: #F59E0B;"/>
+
+                <Label fx:id="lblTitulo" text="Nuevo Cliente"
+                       style="-fx-font-size: 26px;-fx-font-weight: bold;-fx-text-fill: white;"/>
+
+                <Label fx:id="lblSubtitulo" text="Ingresa los datos del nuevo cliente."
+                       style="-fx-font-size: 13px;-fx-text-fill: #D1D5DB;"/>
+
+            </children>
+
+        </VBox>
+
+    </top>
+    <center>
+        <VBox spacing="15.0">
+
+            <padding>
+                <Insets top="20.0" bottom="20.0" left="20.0" right="20.0"/>
+            </padding>
+
+            <children>
+
+                <VBox spacing="10.0"
+                      style="-fx-background-color: white;-fx-background-radius: 8;-fx-border-color: #E5E7EB; -fx-border-radius: 8;">
+
+                    <padding>
+                        <Insets top="20.0" bottom="20.0" left="20.0" right="20.0"/>
+                    </padding>
+
+                    <children>
+
+                        <Label text="Información del cliente"
+                               style="-fx-font-size: 17px; -fx-font-weight: bold;-fx-text-fill: #20252D;"/>
+
+                        <Separator/>
+                        <VBox spacing="5.0">
+
+                            <children>
+
+                                <Label text="RUT *"
+                                       style="-fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                <TextField fx:id="txtRut" promptText="Ej: 12345678-9" prefHeight="36.0"
+                                           style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;"/>
+
+                                <Label text="Ingresa el RUT sin puntos y con guion."
+                                       style="-fx-font-size: 11px; -fx-text-fill: #6B7280;"/>
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox spacing="5.0">
+
+                            <children>
+
+                                <Label text="Nombre completo *"
+                                       style="-fx-font-weight: bold;
+                                              -fx-text-fill: #374151;"/>
+
+                                <TextField fx:id="txtNombre"
+                                           promptText="Ingresa el nombre completo"
+                                           prefHeight="36.0"
+                                           style="-fx-background-color: white;
+                                                  -fx-border-color: #D1D5DB;
+                                                  -fx-border-radius: 5;
+                                                  -fx-background-radius: 5;"/>
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox spacing="5.0">
+
+                            <children>
+
+                                <Label text="Teléfono *" style="-fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                <TextField fx:id="txtTelefono" promptText="Ej: 912345678" prefHeight="36.0"
+                                           style="-fx-background-color: white; -fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;"/>
+
+                                <Label text="El teléfono debe contener 9 dígitos."
+                                       style="-fx-font-size: 11px;-fx-text-fill: #6B7280;"/>
+
+                            </children>
+
+                        </VBox>
+
+                        <Separator/>
+
+                        <Label text="(*) Campos obligatorios." style="-fx-font-size: 11px;-fx-text-fill: #6B7280;"/>
+
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </center>
+    <bottom>
+
+        <HBox spacing="10.0" alignment="CENTER_RIGHT"
+              style="-fx-background-color: white;-fx-border-color: #E5E7EB transparent transparent transparent;">
+            <padding>
+                <Insets top="15.0" bottom="15.0" left="20.0" right="20.0"/>
+            </padding>
+
+            <children>
+
+                <Button fx:id="btnCancelar" text="Cancelar" prefWidth="110.0" prefHeight="38.0"
+                        style="-fx-background-color: #6B7280; -fx-background-radius: 5;-fx-text-fill: white; -fx-font-weight: bold;-fx-cursor: hand;"/>
+
+                <Button fx:id="btnGuardar" text="Guardar cliente" prefWidth="150.0" prefHeight="38.0"
+                        style="-fx-background-color: #F59E0B;-fx-background-radius: 5;-fx-text-fill: #20252D; -fx-font-weight: bold;-fx-cursor: hand;"/>
+
+            </children>
+
+        </HBox>
+
+    </bottom>
+
+</BorderPane>

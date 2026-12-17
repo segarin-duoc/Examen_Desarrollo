@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane minHeight="600.0"
+            minWidth="550.0"
+            prefHeight="720.0"
+            prefWidth="650.0"
+            stylesheets="@styles.css"
+            style="-fx-background-color: #F5F6FA;"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.sa_street_food.controller.PedidoController">
+
+    <top>
+        <VBox spacing="5.0" style="-fx-background-color: #20252D;" BorderPane.alignment="TOP_LEFT">
+
+            <padding>
+                <Insets bottom="18.0" left="20.0" right="20.0" top="18.0"/>
+            </padding>
+
+            <children>
+
+                <Label text="S&amp;A Street Food"
+                       style="-fx-text-fill: #F59E0B;-fx-font-size: 14px;  -fx-font-weight: bold;"/>
+
+                <Label fx:id="lblTitulo" text="Nuevo Pedido"
+                       style="-fx-text-fill: white;-fx-font-size: 24px;-fx-font-weight: bold;"/>
+
+                <Label fx:id="lblSubtitulo" text="Completa los datos para registrar un pedido."
+                       style="-fx-text-fill: #D1D5DB;-fx-font-size: 13px;"/>
+
+            </children>
+
+        </VBox>
+    </top>
+
+    <center>
+
+        <ScrollPane fitToWidth="true" fitToHeight="false" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+                    style="-fx-background-color: transparent;-fx-background: #F5F6FA;-fx-border-color: transparent;"
+                    BorderPane.alignment="CENTER">
+
+            <content>
+
+                <VBox spacing="15.0" style="-fx-background-color: #F5F6FA;">
+
+                    <padding>
+                        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+                    </padding>
+
+                    <children>
+
+
+                        <VBox spacing="15.0" maxWidth="1.7976931348623157E308"
+                              style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #E5E7EB;-fx-border-radius: 8;">
+
+                            <padding>
+                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+                            </padding>
+
+                            <children>
+
+                                <Label text="Información general"
+                                       style="-fx-font-size: 16px;-fx-font-weight: bold; -fx-text-fill: #20252D;"/>
+
+                                <GridPane hgap="15.0" vgap="12.0" maxWidth="1.7976931348623157E308">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                    </columnConstraints>
+
+                                    <rowConstraints>
+                                        <RowConstraints/>
+                                        <RowConstraints/>
+                                        <RowConstraints/>
+                                    </rowConstraints>
+
+                                    <children>
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="0"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Código del Pedido"
+                                                       style="-fx-font-size: 12px;-fx-font-weight: bold; -fx-text-fill: #374151;"/>
+
+                                                <TextField fx:id="txtCodigo" editable="false" promptText="PED-0000"
+                                                           prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                           style="-fx-background-color: #F3F4F6; -fx-border-color: #D1D5DB; -fx-border-radius: 5; -fx-background-radius: 5; -fx-text-fill: #374151;-fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="1"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Cliente"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxCliente" promptText="Seleccionar cliente"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white; -fx-border-color: #D1D5DB; -fx-border-radius: 5; -fx-background-radius: 5; -fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="0"
+                                              GridPane.rowIndex="1">
+
+                                            <children>
+
+                                                <Label text="Tipo de Pedido"
+                                                       style="-fx-font-size: 12px;-fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxTipoPedido" promptText="Seleccionar tipo"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white; -fx-border-color: #D1D5DB; -fx-border-radius: 5;  -fx-background-radius: 5;-fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="1"
+                                              GridPane.rowIndex="1">
+
+                                            <children>
+
+                                                <Label text="Modalidad"
+                                                       style="-fx-font-size: 12px;-fx-font-weight: bold; -fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxModalidad" promptText="Seleccionar modalidad"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white; -fx-border-color: #D1D5DB; -fx-border-radius: 5;-fx-background-radius: 5; -fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="0"
+                                              GridPane.rowIndex="2">
+
+                                            <children>
+
+                                                <Label text="Cantidad"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #374151;"/>
+
+                                                <Spinner fx:id="spnCantidad" editable="false" prefHeight="35.0"
+                                                         maxWidth="1.7976931348623157E308"
+                                                         style="-fx-background-color: white;  -fx-border-color: #D1D5DB; -fx-border-radius: 5; -fx-background-radius: 5; -fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" GridPane.columnIndex="1"
+                                              GridPane.rowIndex="2">
+
+                                            <children>
+
+                                                <Label text="Estado"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <TextField fx:id="txtEstado" editable="false" text="RECIBIDO"
+                                                           prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                           style="-fx-background-color: #F3F4F6; -fx-border-color: #D1D5DB; -fx-border-radius: 5;  -fx-background-radius: 5; -fx-text-fill: #374151;  -fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                    </children>
+                                </GridPane>
+                            </children>
+                        </VBox>
+                        <VBox fx:id="pnlHamburguesa" spacing="15.0" maxWidth="1.7976931348623157E308"
+                              style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #E5E7EB; -fx-border-radius: 8;">
+
+                            <padding>
+                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+                            </padding>
+
+                            <children>
+
+                                <Label text="Datos de hamburguesa"
+                                       style="-fx-font-size: 16px;-fx-font-weight: bold;  -fx-text-fill: #20252D;"/>
+
+                                <HBox spacing="15.0" alignment="CENTER_LEFT">
+
+                                    <children>
+
+
+                                        <VBox spacing="5.0" maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS">
+
+                                            <children>
+
+                                                <Label text="Cantidad de carnes"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #374151;"/>
+
+                                                <Spinner fx:id="spnCantidadCarnes" editable="false" prefHeight="35.0"
+                                                         maxWidth="1.7976931348623157E308"
+                                                         style="-fx-background-color: white;  -fx-border-color: #D1D5DB; -fx-border-radius: 5; -fx-background-radius: 5;-fx-font-size: 13px;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                        <CheckBox fx:id="chkCombo" text="Incluir combo" prefWidth="180.0"
+                                                  style="-fx-font-size: 13px;-fx-text-fill: #374151;"/>
+
+                                    </children>
+
+                                </HBox>
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox fx:id="pnlPizza" spacing="15.0" maxWidth="1.7976931348623157E308"
+                              style="-fx-background-color: white; -fx-background-radius: 8;-fx-border-color: #E5E7EB; -fx-border-radius: 8;">
+
+                            <padding>
+                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+                            </padding>
+
+                            <children>
+
+                                <Label text="Datos de pizza"
+                                       style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #20252D;"/>
+
+                                <GridPane hgap="15.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                    </columnConstraints>
+
+                                    <children>
+
+
+                                        <VBox spacing="5.0" GridPane.columnIndex="0">
+
+                                            <children>
+
+                                                <Label text="Tamaño"
+                                                       style="-fx-font-size: 12px;-fx-font-weight: bold; -fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxTamanoPizza" promptText="Seleccionar tamaño"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5; -fx-background-radius: 5;fx-font-size: 13px;"/>
+                                            </children>
+
+                                        </VBox>
+
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="1">
+
+                                            <children>
+
+                                                <Label text="Ingredientes extra"
+                                                       style="-fx-font-size: 12px;-fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <Spinner fx:id="spnIngredientesExtra" editable="false" prefHeight="35.0"
+                                                         maxWidth="1.7976931348623157E308"
+                                                         style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;-fx-font-size: 13px;"/>
+                                            </children>
+
+                                        </VBox>
+
+                                    </children>
+
+                                </GridPane>
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox fx:id="pnlCompleto" spacing="15.0" maxWidth="1.7976931348623157E308"
+                              style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #E5E7EB;-fx-border-radius: 8;">
+
+                            <padding>
+                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+                            </padding>
+
+                            <children>
+
+                                <Label text="Datos de completo"
+                                       style="-fx-font-size: 16px; -fx-font-weight: bold;-fx-text-fill: #20252D;"/>
+
+                                <GridPane hgap="15.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                    </columnConstraints>
+
+                                    <children>
+
+
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0">
+
+                                            <children>
+
+                                                <Label text="Variedad"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxVariedadCompleto" promptText="Seleccionar variedad"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5; -fx-background-radius: 5;-fx-font-size: 13px;"/>
+                                            </children>
+
+                                        </VBox>
+
+
+                                        <VBox spacing="5.0" GridPane.columnIndex="1">
+
+                                            <children>
+
+                                                <Label text="Tamaño"
+                                                       style="-fx-font-size: 12px; -fx-font-weight: bold;-fx-text-fill: #374151;"/>
+
+                                                <ComboBox fx:id="cbxTamanoCompleto" promptText="Seleccionar tamaño"
+                                                          prefHeight="35.0" maxWidth="1.7976931348623157E308"
+                                                          style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;-fx-font-size: 13px;"/>
+                                            </children>
+
+                                        </VBox>
+
+                                    </children>
+
+                                </GridPane>
+
+                            </children>
+
+                        </VBox>
+
+                        <VBox spacing="10.0" maxWidth="1.7976931348623157E308"
+                              style="-fx-background-color: white; -fx-background-radius: 8;-fx-border-color: #E5E7EB;-fx-border-radius: 8;">
+
+                            <padding>
+                                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+                            </padding>
+
+                            <children>
+
+                                <GridPane hgap="15.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                        <ColumnConstraints percentWidth="50.0"/>
+                                    </columnConstraints>
+
+                                    <children>
+
+                                        <VBox spacing="5.0" GridPane.columnIndex="0">
+
+                                            <children>
+
+                                                <Label text="Precio total"
+                                                       style="-fx-font-size: 13px;-fx-text-fill: #6B7280;"/>
+
+                                                <Label fx:id="lblPrecioTotal" text="\$0"
+                                                       style="-fx-font-size: 28px;-fx-font-weight: bold;-fx-text-fill: #15803D;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                        <VBox spacing="5.0" GridPane.columnIndex="1">
+
+                                            <children>
+
+                                                <Label text="Tiempo de preparación"
+                                                       style="-fx-font-size: 13px; -fx-text-fill: #6B7280;"/>
+
+                                                <Label fx:id="lblTiempoPreparacion" text="0 min"
+                                                       style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #20252D;"/>
+
+                                            </children>
+
+                                        </VBox>
+
+                                    </children>
+
+                                </GridPane>
+
+                            </children>
+
+                        </VBox>
+                    </children>
+
+                </VBox>
+
+            </content>
+
+        </ScrollPane>
+
+    </center>
+
+
+    <bottom>
+
+        <HBox alignment="CENTER_RIGHT" spacing="10.0"
+              style="-fx-background-color: white;-fx-border-color: #E5E7EB transparent transparent transparent;">
+
+            <padding>
+                <Insets bottom="15.0" left="20.0" right="20.0" top="15.0"/>
+            </padding>
+
+            <children>
+
+                <Button fx:id="btnCancelar" text="Cancelar" prefHeight="38.0" prefWidth="110.0" cancelButton="true"
+                        style="-fx-background-color: white;-fx-border-color: #D1D5DB;-fx-border-radius: 5;-fx-background-radius: 5;-fx-text-fill: #374151;-fx-font-weight: bold;-fx-cursor: hand;"/>
+
+                <Button fx:id="btnGuardar" text="Guardar pedido" prefHeight="38.0" prefWidth="150.0"
+                        defaultButton="true"
+                        style="-fx-background-color: #F59E0B;-fx-background-radius: 5;-fx-text-fill: #20252D; -fx-font-weight: bold;-fx-cursor: hand;"/>
+
+            </children>
+
+        </HBox>
+
+    </bottom>
+
+</BorderPane>
